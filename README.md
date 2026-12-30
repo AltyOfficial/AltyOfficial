@@ -3,8 +3,7 @@
 <hr>
 <ul><h2 align="center">About Me:</h2>
 <li>I am 25 y.o.</li>
-<li>Learning Python and Backend for more than a year.</li>
-<li>Coded my own pet-projects and some projects with Yandex.Praktikum.</li>
+<li>Learning Python, c#, unity, gamedev and Backend for more than 4 years now....</li>
 <li>I love nature, cats, games and instrumental music, especially the sound of string musical instruments, although I can't play them. 😞</li>
 </ul>
 <hr>
